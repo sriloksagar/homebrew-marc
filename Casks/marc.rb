@@ -4,7 +4,7 @@ cask "marc" do
 
   url "https://github.com/sriloksagar/MARC/releases/download/v#{version}/MARC.dmg"
   name "MARC"
-  desc "Multi Audio Routing Control for Mac speakers, DDC/CI monitors, and Bluetooth"
+  desc "Multi Audio Routing Control for built-in, DDC/CI display, and Bluetooth speakers"
   homepage "https://github.com/sriloksagar/MARC"
 
   livecheck do
@@ -13,7 +13,7 @@ cask "marc" do
   end
 
   depends_on arch: :arm64
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "MARC.app"
   binary "marc"
